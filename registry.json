@@ -15,6 +15,14 @@
       "catalog": "ShadowHexYT/FrozenKingdom-releases",
       "color": "#60a5fa",
       "about": "FrozenKingdom: WoW: Forever addons and apps"
+    },
+    {
+      "id": "ryan",
+      "name": "Ryan",
+      "github": "rapark14",
+      "catalog": "rapark14/rapark14-releases",
+      "color": "#f59e0b",
+      "about": "Foundry VTT modules"
     }
   ],
   "categories": [
