@@ -27,6 +27,11 @@
       "category": "Apps"
     },
     {
+      "id": "fourfold-crown",
+      "releasesRepo": "JaggerBean/Fourfold-Crown-releases",
+      "category": "Apps"
+    },
+    {
       "id": "mirror",
       "releasesRepo": "JaggerBean/WoWMirror-releases",
       "category": "WoW Addons"
