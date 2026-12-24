@@ -22,6 +22,11 @@
       "category": "Apps"
     },
     {
+      "id": "deckle",
+      "releasesRepo": "JaggerBean/Deckle-releases",
+      "category": "Apps"
+    },
+    {
       "id": "mirror",
       "releasesRepo": "JaggerBean/WoWMirror-releases",
       "category": "WoW Addons"
